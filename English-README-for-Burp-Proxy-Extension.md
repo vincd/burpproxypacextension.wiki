@@ -3,7 +3,7 @@ Burp Proxy PAC Extension
 
 Description
 -----------
-This repository contains source and binary files for the Burp `Proxy PAC` extension.
+This repository contains source and binary files for the Burp `Proxy PAC` extension.  
 Ressources are organized that way:
 ```
 +---proxy_pac.py			: Jython code of the extension
