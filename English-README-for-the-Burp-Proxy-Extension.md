@@ -45,7 +45,7 @@ Dependencies
 
 Copyright and licence
 ---------------------
-All ressources of that repository are distributed under the GPLv3 licence.
+All ressources here are distributed under the GPLv3 licence.
 
 
 Credits
