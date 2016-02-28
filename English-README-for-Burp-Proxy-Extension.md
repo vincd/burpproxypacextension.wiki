@@ -18,21 +18,21 @@ Configuration and usage
 
 1. Select a folder path in the field `Folder for loading modules (optional)` of the `Extender` tab  
 
-2. Add the **JAR file of the `Proxy-vole` library in the previous chosen folder **, it will automatically be taken into account by the extension    
+2. Add the **JAR file of the `Proxy-vole` library in the previous chosen folder**, it will automatically be taken into account by the extension    
 
-3. Charger l'extension `proxy_pac.py` au sein de l'onglet `Extender` : **un onglet `Proxy PAC` apparait au sein des onglets de Burp**  
+3. Load the extension file `proxy_pac.py` inside the `Extender` tab: **a brand new `Proxy PAC` tab shows up next to `Alerts`**  
 
-4. Dans l’onglet `Proxy PAC` nouvellement créé, placer l’URL du fichier proxy PAC, changer au besoin l'interface (localhost par défaut) et le port d'écoute (9090 par défaut) puis cliquer sur `Start Proxy PAC`  
- La **bonne prise en compte des paramètres** est affichée dans l'onglet Burp `Alerts`  
+4. Inside the `Proxy PAC` tab, type the **URL of the proxy.PAC file**, by changing if necessary the interface (by default, localhost) and the listening port (by default, 9090) then click on `Start Proxy PAC`  
+ A **successful initialization** is showed inside the Burp `Alerts`tab  
  
-5. Dans l'onglet Burp `Proxy`, ajouter un `Upstream Proxy Server` avec les paramètres suivants, à adapter vis-à-vis des paramètres choisis à l'étape précédente :
+5. Inside the Burp `Proxy` tab, add an `Upstream Proxy Server` with the following parameters, to adapt according to those been chosen in the previous step:
     ```
     Destination host: *
     Proxy host: 127.0.0.1
     Proxy port: 9090
     ```
 
-6. Configurer le navigateur pour rediriger les flux vers le **proxy Burp** (celui configuré dans l'onglet Burp `Proxy` et **non celui configuré dans l'onglet de l'extension**)
+6. Configure the Web browser to redirect the traffic to the actual **proxy Burp** (the one configured in the Burp `Proxy` tab, **not the one configured in the Proxy PAC extension tab**)
 
 7. Les **traces de prise en compte** du fichier `proxy.pac` apparaissent dans l'onglet de l'extension `Proxy PAC`
 
