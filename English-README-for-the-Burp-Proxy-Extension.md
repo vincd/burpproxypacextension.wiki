@@ -22,7 +22,7 @@ Configuration and usage
 
 3. Load the extension file `proxy_pac.py` inside the `Extender` tab: **a brand new `Proxy PAC` tab shows up next to `Alerts`**  
 
-4. Inside the `Proxy PAC` tab, type the **URL of the proxy.PAC file**, by changing if necessary the interface (by default, localhost) and the listening port (by default, 9090) then click on `Start Proxy PAC`  
+4. Inside the `Proxy PAC` tab, type the **URL of the proxy.pac file**, by changing if necessary the interface (by default, localhost) and the listening port (by default, 9090) then click on `Start Proxy PAC`  
  A **successful initialization** is showed inside the Burp `Alerts`tab  
  
 5. Inside the Burp `Proxy` tab, add an `Upstream Proxy Server` with the following parameters, adapt them according to those been chosen in the previous step:
