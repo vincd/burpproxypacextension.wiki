@@ -34,7 +34,7 @@ Configuration and usage
 
 6. Configure the Web browser to redirect the traffic to the actual **proxy Burp** (the one configured in the Burp `Proxy` tab, **not the one configured in the Proxy PAC extension tab**)
 
-7. **Log traces of the interpretation of the `proxy.pac` file** are displayed in the `Proxy PAC` tab
+7. **Log traces of the interpretation for the configured `proxy.pac` file** are displayed in the `Proxy PAC` tab
 
 
 Dependencies
