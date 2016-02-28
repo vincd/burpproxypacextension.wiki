@@ -25,7 +25,7 @@ Configuration and usage
 4. Inside the `Proxy PAC` tab, type the **URL of the proxy.PAC file**, by changing if necessary the interface (by default, localhost) and the listening port (by default, 9090) then click on `Start Proxy PAC`  
  A **successful initialization** is showed inside the Burp `Alerts`tab  
  
-5. Inside the Burp `Proxy` tab, add an `Upstream Proxy Server` with the following parameters, to adapt according to those been chosen in the previous step:
+5. Inside the Burp `Proxy` tab, add an `Upstream Proxy Server` with the following parameters, adapt them according to those been chosen in the previous step:
     ```
     Destination host: *
     Proxy host: 127.0.0.1
@@ -34,21 +34,21 @@ Configuration and usage
 
 6. Configure the Web browser to redirect the traffic to the actual **proxy Burp** (the one configured in the Burp `Proxy` tab, **not the one configured in the Proxy PAC extension tab**)
 
-7. Les **traces de prise en compte** du fichier `proxy.pac` apparaissent dans l'onglet de l'extension `Proxy PAC`
+7. **Log traces of the interpretation of the `proxy.pac` file** are displayed in the `Proxy PAC` tab
 
 
-Dépendances
+Dependencies
 -----------
-* La bibliothèque `Jython`, téléchargeable [ici](http://search.maven.org/remotecontent?filepath=org/python/jython-standalone/2.7.0/jython-standalone-2.7.0.jar)
-* La bibliothèque `Proxy-vole`, incluse dans ce dépôt et téléchargeable [ici](https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/proxy-vole/proxy-vole_20131209_bin.zip), qui assure l'interprétation du fichier .PAC
+* The `Jython` interpreter, to download [here](http://search.maven.org/remotecontent?filepath=org/python/jython-standalone/2.7.0/jython-standalone-2.7.0.jar)
+* The `Proxy-vole` library, included in this repository or to download [here](https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/proxy-vole/proxy-vole_20131209_bin.zip). This library is in charge of the interpretation of proxy.pac files
 
 
-Copyright et licence
+Copyright and licence
 ---------------------
-Toutes les ressources de ce dépôt sont distribuées sous licence GPLv3.
+All ressources of that repository are distributed under the GPLv3 licence.
 
 
-Crédits
+Credits
 -------
 * Vincent Dépériers
 * Thomas Debize
